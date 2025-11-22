@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\pagar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\pagar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\pagar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\pagar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|c:\\users\\luisp\\downloads\\sistema de gest\u00E3o de estacionamento- 27971 - 27953 - 27216\\sistema de gest\u00E3o de estacionamento- 27971 - 27953 - 27216\\gestaoestacionamento\\gestaoestacionamento\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\atualizar_reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\atualizar_reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|c:\\users\\luisp\\downloads\\sistema de gest\u00E3o de estacionamento- 27971 - 27953 - 27216\\sistema de gest\u00E3o de estacionamento- 27971 - 27953 - 27216\\gestaoestacionamento\\gestaoestacionamento\\novocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\novocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\novocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\novocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\novareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\novareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\verpagamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\verpagamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\verpagamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\verpagamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\saidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\saidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\saidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\saidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\atualizar_reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\atualizar_reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\entrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\novareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaodeEstacionamento.csproj|solutionrelative:gestaoestacionamento\\novareserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaoEstacionamento.csproj|C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\gestaoestacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CC4A62-2508-464A-9F6C-6DB65CB9A443}|GestaoEstacionamento\\GestaoEstacionamento.csproj|solutionrelative:gestaoestacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Login.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Login.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Login.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:14:35.896Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Form1.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.903Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NovoCliente.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovoCliente.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\NovoCliente.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovoCliente.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\NovoCliente.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwFcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Atualizar_Reserva.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Atualizar_Reserva.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Atualizar_Reserva.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.83Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Clientes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Clientes.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Clientes.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Clientes.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Clientes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.821Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Form1.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Form1.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAgwLIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditarCliente.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\EditarCliente.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\EditarCliente.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\EditarCliente.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\EditarCliente.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.822Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pagar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Pagar.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Pagar.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Pagar.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Pagar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.847Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pagar.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Pagar.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Pagar.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Pagar.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Pagar.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VerPagamentos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\VerPagamentos.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\VerPagamentos.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\GestaoEstacionamento (3)\\GestaoEstacionamento (2)\\GestaoEstacionamento\\GestaoEstacionamento\\VerPagamentos.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\GestaoEstacionamento (3)\\GestaoEstacionamento (2)\\GestaoEstacionamento\\GestaoEstacionamento\\VerPagamentos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-22T15:13:42.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Entrada.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Entrada.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Entrada.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Entrada.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\Entrada.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.833Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NovaReserva.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovaReserva.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\NovaReserva.cs",
+              "ToolTip": "C:\\Users\\rodra\\OneDrive\\Ambiente de Trabalho\\GestaoEstacionamento\\GestaoEstacionamento\\NovaReserva.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\rodra\\OneDrive\\Ambiente de Trabalho\\GestaoEstacionamento\\GestaoEstacionamento\\NovaReserva.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-22T15:13:42.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NovoCliente.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovoCliente.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\NovoCliente.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovoCliente.cs [Design]",
+              "RelativeToolTip": "GestaoEstacionamento\\NovoCliente.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.909Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Clientes.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Clientes.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Clientes.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Clientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:41.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VerPagamentos.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\VerPagamentos.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\VerPagamentos.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\VerPagamentos.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\VerPagamentos.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAUwIAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-22T15:13:42.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditarCliente.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\EditarCliente.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\EditarCliente.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\EditarCliente.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\EditarCliente.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA4wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Saidas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Saidas.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Saidas.cs",
+              "ToolTip": "C:\\Users\\luisp\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Saidas.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Saidas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Saidas.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Saidas.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Saidas.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Saidas.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Saidas.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAcwF0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Reservas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Reservas.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Reservas.cs",
+              "ToolTip": "C:\\Users\\luisp\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Reservas.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Reservas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Vagas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Vagas.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Vagas.cs",
+              "ToolTip": "C:\\Users\\luisp\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Vagas.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\GestaoEstacionamento\\GestaoEstacionamento\\Vagas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Atualizar_Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Atualizar_Reserva.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAqwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Program.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Program.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Program.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Entrada.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Entrada.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Entrada.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Entrada.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Entrada.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAiwGEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NovaReserva.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovaReserva.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\NovaReserva.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\NovaReserva.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\NovaReserva.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAEwGkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-22T15:13:42.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Program.cs",
+              "RelativeDocumentMoniker": "GestaoEstacionamento\\Program.cs",
+              "ToolTip": "C:\\Users\\luisp\\Downloads\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\Sistema de Gest\u00E3o de Estacionamento- 27971 - 27953 - 27216\\GestaoEstacionamento\\GestaoEstacionamento\\Program.cs",
+              "RelativeToolTip": "GestaoEstacionamento\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:13:42.837Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

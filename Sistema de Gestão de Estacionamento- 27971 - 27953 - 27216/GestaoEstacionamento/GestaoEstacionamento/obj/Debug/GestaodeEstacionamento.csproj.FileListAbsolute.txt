@@ -1,0 +1,44 @@
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.AssemblyReference.cache
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Properties.Resources.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.GenerateResource.cache
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.CoreCompileInputs.cache
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.exe.config
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.exe
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.pdb
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.exe
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.pdb
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Login.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Vagas.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Entrada.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Saidas.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Clientes.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.NovoCliente.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.EditarCliente.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.NovaReserva.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.ConsultaReservas.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Atualizar_Reserva.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Form1.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Pagar.resources
+C:\Users\luisp\source\repos\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.VerPagamentos.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.exe.config
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.exe
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\bin\Debug\GestaoEstacionamento.pdb
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.AssemblyReference.cache
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.EditarCliente.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Entrada.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Clientes.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Atualizar_Reserva.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Form1.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Login.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.NovaReserva.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.NovoCliente.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Pagar.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Properties.Resources.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.ConsultaReservas.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Saidas.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.Vagas.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.VerPagamentos.resources
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.GenerateResource.cache
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaodeEstacionamento.csproj.CoreCompileInputs.cache
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.exe
+C:\Users\luisp\Downloads\GestaoEstacionamento (3)\GestaoEstacionamento (2)\GestaoEstacionamento\GestaoEstacionamento\obj\Debug\GestaoEstacionamento.pdb
